@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shifa Naik — Senior Full Stack Developer</title>
+<meta name="description" content="Shifa Naik — Senior PHP/Full Stack Developer specializing in multi-tenant SaaS, Laravel, Angular, and payment integrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <nav class="nav" aria-label="Primary">
+        <a href="#" class="nav-logo">/shifa-naik</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">/about</a></li>
+            <li><a href="#skills">/skills</a></li>
+            <li><a href="#projects">/projects</a></li>
+            <li><a href="#experience">/experience</a></li>
+            <li><a href="#contact">/contact</a></li>
+            <li><a href="assets/Shifa_Naik_Resume.pdf" class="nav-cta" download>Download résumé</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-text">
+                <div class="avatar-wrap">
+                    <img src="assets/profile.jpg" alt="Portrait of Shifa Naik" class="avatar">
+                    <span class="avatar-status" title="Open to opportunities"></span>
+                </div>
+                <p class="eyebrow">GET /shifa-naik</p>
+                <h1>Shifa Naik</h1>
+                <p class="hero-role">Senior PHP Developer &amp; Full Stack Engineer</p>
+                <p class="hero-desc">
+                    I build the backend plumbing of SaaS products &mdash; multi-tenant architecture,
+                    billing systems, and the APIs that hold it all together. 5+ years shipping
+                    production platforms in Laravel, Angular, and MySQL.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View projects</a>
+                    <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                </div>
+            </div>
+
+            <div class="hero-panel" aria-hidden="false">
+                <div class="panel-titlebar">
+                    <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                    <span class="panel-path">response.json</span>
+                </div>
+                <pre class="panel-body"><code id="jsonResponse"></code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <p class="section-label">/about</p>
+        <div class="comment-block">
+            <p>/**</p>
+            <p>&nbsp;* Results-driven Full Stack Developer with 5+ years designing, building, and
+            shipping scalable web applications across fintech, SaaS, WordPress, and workspace domains.</p>
+            <p>&nbsp;* Deep experience in multi-tenant SaaS architecture, RBAC, Stripe billing flows,
+            and third-party integrations &mdash; Xero, Firebase, SendGrid, Zapier, GoHighLevel, and more.</p>
+            <p>&nbsp;* Comfortable owning a feature end-to-end: schema design, API, frontend, and the
+            cron job that keeps it all running at 3am.</p>
+            <p>&nbsp;*/</p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <p class="section-label">/skills</p>
+        <h2 class="section-title">Schema</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Languages</h3>
+                <div class="tag-row">
+                    <span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Frameworks</h3>
+                <div class="tag-row">
+                    <span class="tag">Laravel 9</span><span class="tag">CodeIgniter</span><span class="tag">Angular 14+</span><span class="tag">RxJS</span><span class="tag">Bootstrap</span><span class="tag">Blade</span><span class="tag">Vite</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Databases</h3>
+                <div class="tag-row">
+                    <span class="tag">MySQL</span><span class="tag">Eloquent ORM</span><span class="tag">MongoDB</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>APIs &amp; Auth</h3>
+                <div class="tag-row">
+                    <span class="tag">REST APIs</span><span class="tag">Laravel Sanctum</span><span class="tag">JWT</span><span class="tag">RBAC</span><span class="tag">Webhooks</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Integrations</h3>
+                <div class="tag-row">
+                    <span class="tag">Stripe</span><span class="tag">Xero</span><span class="tag">Firebase</span><span class="tag">SendGrid</span><span class="tag">Zapier</span><span class="tag">GoHighLevel</span><span class="tag">GA4</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Automation</h3>
+                <div class="tag-row">
+                    <span class="tag">Cron Jobs</span><span class="tag">CI/CD</span><span class="tag">Git</span><span class="tag">CLI Tooling</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <p class="section-label">/projects</p>
+        <h2 class="section-title">Endpoints</h2>
+
+        <div class="endpoint-card">
+            <div class="endpoint-head">
+                <span class="method method-get">GET</span>
+                <span class="endpoint-path">/projects/snipurl</span>
+                <span class="status status-200">200 OK</span>
+            </div>
+            <h3 class="endpoint-title">SnipURL &mdash; URL Shortener with Click Analytics</h3>
+            <p class="endpoint-desc">
+                A self-contained PHP/MySQL URL shortener with custom aliases, per-click analytics,
+                and a JSON API. PDO prepared statements throughout, validated inputs, no framework overhead.
+            </p>
+            <div class="tag-row">
+                <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">PDO</span><span class="tag">REST API</span>
+            </div>
+            <a href="https://github.com/shaikhshifa/url-shortener" class="btn btn-small" target="_blank" rel="noopener">View source →</a>
+        </div>
+
+        <div class="endpoint-card">
+            <div class="endpoint-head">
+                <span class="method method-get">GET</span>
+                <span class="endpoint-path">/projects/snippet-preview</span>
+                <span class="status status-200">200 OK</span>
+            </div>
+            <h3 class="endpoint-title">Snippet Preview &mdash; Base64 ⇄ HTML Converter</h3>
+            <p class="endpoint-desc">
+                A Node.js/Express/MongoDB tool that decodes Base64 into beautified HTML with a live,
+                sandboxed preview, plus save-and-share links. Iframe sandboxing keeps previewed
+                code isolated from the parent page.
+            </p>
+            <div class="tag-row">
+                <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">EJS</span>
+            </div>
+            <a href="https://github.com/shaikhshifa/snippet-preview" class="btn btn-small" target="_blank" rel="noopener">View source →</a>
+        </div>
+
+        <div class="endpoint-card endpoint-pending">
+            <div class="endpoint-head">
+                <span class="method method-post">POST</span>
+                <span class="endpoint-path">/projects/ai-code-review-bot</span>
+                <span class="status status-202">202 Accepted</span>
+            </div>
+            <h3 class="endpoint-title">AI Code Review Bot &mdash; GitHub App</h3>
+            <p class="endpoint-desc">
+                A GitHub App that listens for pull request webhooks and posts automated code review
+                feedback generated by the Claude API &mdash; flagging bugs, security issues, and
+                performance concerns per file.
+            </p>
+            <div class="tag-row">
+                <span class="tag">Node.js</span><span class="tag">GitHub Webhooks</span><span class="tag">Claude API</span><span class="tag">Octokit</span>
+            </div>
+            <span class="btn btn-small btn-disabled">In progress</span>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+        <p class="section-label">/experience</p>
+        <h2 class="section-title">Changelog</h2>
+
+        <div class="changelog">
+            <div class="changelog-entry">
+                <span class="version">v5.0.0</span>
+                <div class="changelog-body">
+                    <h3>SageWorkspace v2 &mdash; Multi-tenant Workspace SaaS</h3>
+                    <p class="changelog-meta">eBrandz LLP &middot; Full Stack Developer &middot; Laravel 9, Stripe, Xero, Firebase</p>
+                    <ul>
+                        <li>Built and maintained a Laravel 9 multi-tenant platform across 60+ controllers and 370+ Blade views.</li>
+                        <li>Implemented RBAC across multi-tenant hierarchies and Stripe subscription billing via Laravel Cashier.</li>
+                        <li>Integrated Xero, Firebase, and Kisi access control for end-to-end workspace operations.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="changelog-entry">
+                <span class="version">v4.0.0</span>
+                <div class="changelog-body">
+                    <h3>WordPress SaaS Platform &mdash; Website Lifecycle Management</h3>
+                    <p class="changelog-meta">eBrandz LLP &middot; Full Stack Developer &middot; Angular 14+, Stripe, GA4</p>
+                    <ul>
+                        <li>Built a modular, lazy-loaded Angular frontend with role-based portals for four user types.</li>
+                        <li>Shipped complex Stripe checkout/subscription flows and automated billing recovery via cron.</li>
+                        <li>Integrated GA4, GoHighLevel CRM, and MainWP for marketing and lifecycle automation.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="changelog-entry">
+                <span class="version">v3.0.0</span>
+                <div class="changelog-body">
+                    <h3>Lead Detector &mdash; SaaS Lead Management Platform</h3>
+                    <p class="changelog-meta">eBrandz LLP &middot; Senior Software Engineer &middot; Angular 14, PHP CodeIgniter</p>
+                    <ul>
+                        <li>Owned end-to-end delivery of a multi-tenant lead management platform.</li>
+                        <li>Designed secure REST APIs with JWT auth and sharded MySQL for lead-processing scale.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="changelog-entry">
+                <span class="version">v2.0.0</span>
+                <div class="changelog-body">
+                    <h3>Core Banking Solutions &mdash; Credit Society Platform</h3>
+                    <p class="changelog-meta">Smarttech Solutions &middot; PHP Full Stack Developer &middot; CodeIgniter, MySQL</p>
+                    <ul>
+                        <li>Built a core banking web app covering accounts, loans, EMI tracking, and financial reporting.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="changelog-entry">
+                <span class="version">v1.0.0</span>
+                <div class="changelog-body">
+                    <h3>E-Pass &amp; Agent Collection Apps &mdash; Hybrid Mobile</h3>
+                    <p class="changelog-meta">Smarttech Solutions &middot; Mobile &amp; Backend Developer &middot; Apache Cordova</p>
+                    <ul>
+                        <li>Built hybrid mobile apps for account balance checks and field EMI collection via REST/JSON.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <p class="section-label">/contact</p>
+        <div class="endpoint-card">
+            <div class="endpoint-head">
+                <span class="method method-post">POST</span>
+                <span class="endpoint-path">/contact</span>
+            </div>
+            <h3 class="endpoint-title">Let's build something.</h3>
+            <p class="endpoint-desc">Open to senior full-stack and backend roles. Reach out any time.</p>
+            <div class="contact-links">
+                <a href="mailto:shaikhshifa7860@gmail.com" class="contact-link">
+                    <span class="contact-label">email</span> shaikhshifa7860@gmail.com
+                </a>
+                <a href="tel:+918879490757" class="contact-link">
+                    <span class="contact-label">phone</span> +91 8879490757
+                </a>
+                <a href="https://github.com/shaikhshifa" class="contact-link" target="_blank" rel="noopener">
+                    <span class="contact-label">github</span> github.com/shaikhshifa
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; <span id="year"></span> Shifa Naik. Built with HTML, CSS &amp; JS &mdash; no framework, on purpose.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
